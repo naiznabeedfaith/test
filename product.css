@@ -1,0 +1,258 @@
+/* =====================================
+   PRODUCT PAGE
+===================================== */
+
+.product-page{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    padding:80px 8%;
+    align-items:start;
+}
+
+/* ======================
+   PRODUCT IMAGES
+====================== */
+
+.product-images{
+    display:flex;
+    flex-direction:column;
+}
+
+.main-image{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.main-image:hover{
+    transform:scale(1.02);
+}
+
+.thumbnail-row{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.thumbnail-row img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:10px;
+    cursor:pointer;
+    border:2px solid transparent;
+    transition:.3s;
+}
+
+.thumbnail-row img:hover{
+    border-color:#b8860b;
+}
+
+/* ======================
+   PRODUCT INFO
+====================== */
+
+.product-info h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.product-info h2{
+    color:#b8860b;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.product-info p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.product-info h3{
+    margin:25px 0 15px;
+}
+
+/* ======================
+   SIZE BUTTONS
+====================== */
+
+.sizes{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.sizes button{
+    width:50px;
+    height:50px;
+    border:1px solid #ccc;
+    background:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sizes button:hover,
+.sizes button.active{
+    background:#111;
+    color:#fff;
+}
+
+/* ======================
+   COLOR OPTIONS
+====================== */
+
+.colors{
+    display:flex;
+    gap:15px;
+}
+
+.colors span{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    cursor:pointer;
+    border:2px solid #ddd;
+    transition:.3s;
+}
+
+.colors span:hover{
+    transform:scale(1.15);
+}
+
+.black{
+    background:#000;
+}
+
+.cream{
+    background:#f5deb3;
+}
+
+.pink{
+    background:#ff69b4;
+}
+
+/* ======================
+   QUANTITY
+====================== */
+
+.product-info input{
+    width:90px;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:30px;
+    font-size:18px;
+    text-align:center;
+}
+
+/* ======================
+   BUTTONS
+====================== */
+
+.buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.buttons button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.cart{
+    background:#111;
+    color:#fff;
+}
+
+.buy{
+    background:#b8860b;
+    color:#fff;
+}
+
+.cart:hover{
+    background:#333;
+}
+
+.buy:hover{
+    background:#8b6508;
+}
+
+/* ======================
+   DESCRIPTION
+====================== */
+
+.description{
+    padding:0 8% 80px;
+}
+
+.description h2{
+    margin-bottom:20px;
+}
+
+.description p{
+    line-height:1.8;
+    color:#666;
+}
+
+/* ======================
+   RELATED PRODUCTS
+====================== */
+
+.related{
+    padding:0 8% 80px;
+}
+
+.related h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media(max-width:992px){
+
+.product-page{
+    grid-template-columns:1fr;
+}
+
+.thumbnail-row{
+    justify-content:center;
+}
+
+}
+
+@media(max-width:768px){
+
+.product-info h1{
+    font-size:32px;
+}
+
+.product-info h2{
+    font-size:28px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+.buttons button{
+    width:100%;
+}
+
+.thumbnail-row img{
+    width:70px;
+    height:70px;
+}
+
+}

@@ -1,0 +1,172 @@
+/* ==========================
+   SHOP PAGE
+========================== */
+
+.shop-banner{
+    height:300px;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("images/shop-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    text-align:center;
+}
+
+.shop-banner h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.shop-banner p{
+    font-size:18px;
+}
+
+/* ==========================
+   SEARCH & FILTER
+========================== */
+
+.shop-tools{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:50px 8%;
+    background:#fff;
+}
+
+.shop-tools input,
+.shop-tools select{
+    padding:15px 20px;
+    border:1px solid #ddd;
+    border-radius:30px;
+    font-size:15px;
+    outline:none;
+}
+
+.shop-tools input{
+    width:320px;
+}
+
+.shop-tools select{
+    cursor:pointer;
+}
+
+.shop-tools input:focus,
+.shop-tools select:focus{
+    border-color:#b8860b;
+}
+
+/* ==========================
+   PRODUCTS
+========================== */
+
+.shop-products{
+    padding:80px 8%;
+}
+
+.shop-products .product-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.shop-products .product-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s;
+    position:relative;
+    text-align:center;
+}
+
+.shop-products .product-card:hover{
+    transform:translateY(-10px);
+}
+
+.shop-products .product-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.shop-products h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.shop-products .price{
+    color:#b8860b;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.shop-products button{
+    margin-bottom:25px;
+    padding:12px 35px;
+    border:none;
+    border-radius:30px;
+    background:#111;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.shop-products button:hover{
+    background:#b8860b;
+}
+
+/* SALE BADGE */
+
+.sale{
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#d62828;
+    color:#fff;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.shop-products .product-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.shop-banner h1{
+    font-size:38px;
+}
+
+.shop-tools{
+    flex-direction:column;
+}
+
+.shop-tools input{
+    width:100%;
+}
+
+.shop-tools select{
+    width:100%;
+}
+
+.shop-products .product-grid{
+    grid-template-columns:1fr;
+}
+
+}
